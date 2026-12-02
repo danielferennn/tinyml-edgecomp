@@ -25,7 +25,3 @@ Build dapat dijalankan tanpa kredensial. Untuk menghubungkan papan ke jaringan, 
 ## MQTT
 
 Topik: `sensorstation/node-01/kondisi_lokal`. Ambang `CONF_MIN = 0.6` dan `K_STABIL = 2` jendela berturut-turut. Saat broker terhubung, firmware mengirim status stabil pertama, lalu hanya perubahan status stabil. Port bawaan 1883 tidak memakai TLS; gunakan broker di jaringan praktikum tepercaya, bukan broker yang terbuka ke internet.
-
-## Status pengujian
-
-Implementasi numerik diuji di Linux/Docker dan firmware berhasil dikompilasi dengan PlatformIO. Pengujian pada ESP32 fisik belum dilakukan.
